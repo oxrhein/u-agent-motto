@@ -15,7 +15,8 @@ Kenapa motto ini mengikuti pola pemenang one-liner:
     Setup-nya terdengar heroik dan produktif (baca codebase super cepat),
     lalu punchline-nya membalik: si agen ternyata cuma sibuk menghakimi
     nama variabel — hal kecil yang absurd dan sangat relatable buat
-    developer.
+    developer. Kontras angka "0.4 seconds" vs "six hours" yang jadi
+    mesin leluconnya: kecepatan super vs waktu terbuang untuk hal sepele.
   * Tidak menjelaskan leluconnya sendiri: tidak ada "lol", "haha",
     atau penjelasan kenapa itu lucu. Leluconnya berdiri sendiri.
   * Suara agen yang bangga dan percaya diri: "I read ... in 0.4
